@@ -1,3 +1,5 @@
+<img src="docs/cabecera.webp" width="100%" alt="Un laberinto de noche visto desde arriba, dibujado con letras. Una luz sale de un error, «importe no válido», recorre los pasillos, se equivoca una vez y llega al archivo que lo causó: enero-2027.csv.">
+
 # mcp-averias
 
 [![Pruebas](https://github.com/Cofrade/mcp-averias/actions/workflows/pruebas.yml/badge.svg)](https://github.com/Cofrade/mcp-averias/actions/workflows/pruebas.yml)
